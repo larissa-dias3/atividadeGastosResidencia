@@ -1,3 +1,6 @@
 nome:			valor
 Larissa			5,00
 Luiza1			10,00
+Nathaly			50,00
+teste			7
+Daniela 		80
