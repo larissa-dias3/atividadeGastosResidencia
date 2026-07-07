@@ -1,0 +1,3 @@
+nome:			valor
+Larissa			5,00
+Luiza1			10,00
