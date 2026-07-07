@@ -4,3 +4,5 @@ Luiza1			10,00
 Nathaly			50,00
 teste			7
 Daniela 		80
+
+guilherme 		46
